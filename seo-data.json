@@ -84,6 +84,13 @@
       "type": "website"
     },
     {
+      "path": "fm-dial.html",
+      "title": "India FM Dial",
+      "description": "A transistor-radio dial for Indian cities. Turn it, and when the needle lands on a station it plays that station's live internet stream.",
+      "type": "website",
+      "image": "images/fm-dial/og.jpg"
+    },
+    {
       "path": "footsal.html",
       "title": "FootSal",
       "description": "A turn-based, secret-planning football game in a live 3D stadium. Set your shape, plan the pass chain, stop the strike meter, and see whose plan wins.",
