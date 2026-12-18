@@ -136,6 +136,7 @@ async function findStreams(s){
 async function playFM(s){
   const key=city+s[0];
   current={key,s};
+  stopStream(); // don't let the previous station keep playing if this one has no playable stream
   status('Tuning…','busy');
   try{cands=await findStreams(s)}catch(e){cands=[]}
   if(current?.key!==key)return;
