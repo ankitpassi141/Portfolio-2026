@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C8303B"/><stop offset="1" stop-color="#7E121C"/></linearGradient>
+<clipPath id="c"><rect width="256" height="256" rx="56"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="256" height="256" fill="url(#bg)"/>
+<rect x="40" y="18" width="8" height="56" rx="4" fill="#2A1A1D" transform="rotate(-28 44 74)"/>
+<rect x="34" y="70" width="188" height="72" rx="16" fill="#D9F1FF"/>
+<text x="128" y="124" text-anchor="middle" font-family="'Share Tech Mono',Consolas,monospace" font-size="46" fill="#0F2A3A">98.3</text>
+<rect x="34" y="158" width="188" height="64" rx="14" fill="#1B1214"/>
+<g stroke="#BBA9AD" stroke-width="3" stroke-linecap="round">
+<line x1="54" y1="210" x2="54" y2="196"/><line x1="74" y1="210" x2="74" y2="202"/><line x1="94" y1="210" x2="94" y2="196"/><line x1="114" y1="210" x2="114" y2="202"/><line x1="142" y1="210" x2="142" y2="202"/><line x1="162" y1="210" x2="162" y2="196"/><line x1="182" y1="210" x2="182" y2="202"/><line x1="202" y1="210" x2="202" y2="196"/>
+</g>
+<circle cx="94" cy="174" r="5" fill="#FFD23F"/><circle cx="182" cy="174" r="5" fill="#FFD23F"/>
+<rect x="125" y="162" width="6" height="56" rx="3" fill="#FF3B47"/>
+</g>
+</svg>

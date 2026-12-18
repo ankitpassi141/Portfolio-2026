@@ -66,7 +66,7 @@ its `<head>`, right after the viewport meta tag.
 
 Each experiment hosted on this site uses its own logo as its favicon
 instead of the site-wide one: `constellations.html`, `valley-drive.html`,
-`sunflower.html`, `primitive-art.html`, `qr-city.html`, `open-water.html`
+`sunflower.html`, `primitive-art.html`, `qr-city.html`, `open-water.html`, `fm-dial.html`
 and `footsal.html`. Their `<head>` carries this block in place of the
 seven lines above (no `.ico` and no site manifest, so the browser doesn't
 fall back to the site icon):
